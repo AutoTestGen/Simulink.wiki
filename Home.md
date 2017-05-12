@@ -4,4 +4,4 @@ We will use this website for distributing project artifacts for the ASE reviewer
 
 ## Collections of Simulink models
 
-URLs to the repositories, along with list of models can be downloaded from [here](https://docs.google.com/spreadsheets/d/1dwWhp4MtPdzKL04C2yc84bH-MwKI9vVPbS1bXdRdwfk/pub?output=xlsx).
+URLs to the homepages of the Simulink projects, along with the list of models can be downloaded from [here](https://docs.google.com/spreadsheets/d/1dwWhp4MtPdzKL04C2yc84bH-MwKI9vVPbS1bXdRdwfk/pub?output=xlsx).
