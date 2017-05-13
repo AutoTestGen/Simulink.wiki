@@ -6,6 +6,10 @@ We will use this website for distributing project artifacts for the ASE reviewer
 
 URLs to the homepages of the Simulink projects, along with the list of models can be downloaded from [here](https://docs.google.com/spreadsheets/d/1dwWhp4MtPdzKL04C2yc84bH-MwKI9vVPbS1bXdRdwfk/pub?output=xlsx).
 
+## Generated models for comparison with CyFuzz
+
+WARNING: Opening the link/models will expose authors: [link](https://www.dropbox.com/s/vz2lf7ogtf9cd8m/collection.zip?dl=0)
+
 ## Models used in correlation analysis
 
 Data format: Model class; Model name
