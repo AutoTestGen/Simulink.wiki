@@ -12,15 +12,17 @@ WARNING: Opening the following link (and code) may expose the authors.
 
 [Download](https://www.dropbox.com/s/tddm4w1lklf6lwh/ASE_Model_Metrics_Tool.zip?dl=0)
 
-## Collections of Simulink models
+## Collections of Simulink models studied in the paper
 
-URLs to the homepages of the Simulink projects, along with the list of models can be downloaded from [here](https://docs.google.com/spreadsheets/d/1dwWhp4MtPdzKL04C2yc84bH-MwKI9vVPbS1bXdRdwfk/pub?output=xlsx).
+URLs to the homepages of the Simulink models (individual list of the models) can be downloaded from [here](https://docs.google.com/spreadsheets/d/1dwWhp4MtPdzKL04C2yc84bH-MwKI9vVPbS1bXdRdwfk/pub?output=xlsx).
 
-## Generated models for comparison with CyFuzz
+## Sample collection of random generated models
 
 WARNING: Opening the link/models will expose the authors: [link](https://www.dropbox.com/s/vz2lf7ogtf9cd8m/collection.zip?dl=0)
 
-## Models used in correlation analysis
+## Models used in correlation analysis in the paper
+
+We used following models in the correlation analysis:
 
 Data format: Model class; Model name
 
