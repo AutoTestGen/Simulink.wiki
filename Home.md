@@ -6,21 +6,13 @@ We will use this website for distributing project artifacts for the ICSE reviewe
 
 URLs to the homepages of the Simulink models (individual list of the models) can be downloaded from [here](https://docs.google.com/spreadsheets/d/e/2PACX-1vRfWEG1kCW1A5MsolYUqWUtTy1Gjr958GxYknVMepXfaslr_sNEfe9mSc6yNuw1dbtB6n1TRh4eFHYM/pub?output=xlsx).
 
-## Models demonstrating bugs
-
-WARNING:  Opening the models will expose the authors' identities: [link](https://www.dropbox.com/s/zygqsj435jv9vzd/bugs.zip?dl=0)
-
 ## Tools (and code)
 
 To run SLForge, make configuration changes in `cfg.m` and then run `sgtest.m`
 To run model-metric collection tools, place the name of the models in the `analyze_complexity_cfg.m` file.
-Next, run the tool analyze_complexity.go method in Matlab
+Next, to run the tool, run the go function from the analyze_complexity.m file in Matlab.
 
 [Tool Download](https://www.dropbox.com/s/1whc9pkgjn54kaw/SLForge.zip?dl=0)
-
-## Sample collection of random generated models
-
-WARNING: Opening the models may expose the authors: [link](https://www.dropbox.com/s/vz2lf7ogtf9cd8m/collection.zip?dl=0)
 
 ## Simulink configuration (used for model study)
 
