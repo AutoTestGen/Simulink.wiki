@@ -1,24 +1,26 @@
-# Automatically Finding Bugs in Cyber-Physical Systems Development Environments
+# Automatically Finding Bugs in Cyber-Physical Systems Development Environments using SLForge
 
 We will use this website for distributing project artifacts for the ICSE reviewers.
-
-## Models exposing bugs
-
-WARNING: Opening the models will expose the authors' identities: [link](https://www.dropbox.com/s/zbw3gqgjiwyh8id/ASEbugs.zip?dl=0)
-
-## Tools (and code)
-
-WARNING: Opening the following link (and code) may expose the authors.
-
-[Download](https://www.dropbox.com/s/tddm4w1lklf6lwh/ASE_Model_Metrics_Tool.zip?dl=0)
 
 ## Collections of Simulink models studied in the paper (blinded)
 
 URLs to the homepages of the Simulink models (individual list of the models) can be downloaded from [here](https://docs.google.com/spreadsheets/d/1dwWhp4MtPdzKL04C2yc84bH-MwKI9vVPbS1bXdRdwfk/pub?output=xlsx).
 
+## Models demonstrating bugs
+
+WARNING:  Opening the models will expose the authors' identities: [link](https://www.dropbox.com/s/zygqsj435jv9vzd/bugs.zip?dl=0)
+
+## Tools (and code)
+
+To run SLForge, make configuration changes in `cfg.m` and then run `sgtest.m`
+To run model-metric collection tools, place the name of the models in the `analyze_complexity_cfg.m` file.
+Next, run the tool analyze_complexity.go method in Matlab
+
+[Tool Download](https://www.dropbox.com/s/1whc9pkgjn54kaw/SLForge.zip?dl=0)
+
 ## Sample collection of random generated models
 
-WARNING: Opening the link/models will expose the authors: [link](https://www.dropbox.com/s/vz2lf7ogtf9cd8m/collection.zip?dl=0)
+WARNING: Opening the models may expose the authors: [link](https://www.dropbox.com/s/vz2lf7ogtf9cd8m/collection.zip?dl=0)
 
 ## Simulink configuration (used for model study)
 
