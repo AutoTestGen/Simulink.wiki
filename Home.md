@@ -1,4 +1,4 @@
-# Automatically Finding Bugs in Cyber-Physical Systems Development Environments using SLForge
+# Automatically Finding Bugs in Cyber-Physical Systems Development Tools using SLForge
 
 We will use this website for distributing project artifacts for the ICSE reviewers.
 
@@ -12,7 +12,10 @@ To run SLForge, make configuration changes in `cfg.m` and then run `sgtest.m`
 To run model-metric collection tools, place the name of the models in the `analyze_complexity_cfg.m` file.
 Next, to run the tool, run the go function from the analyze_complexity.m file in Matlab.
 
-[Tool Download](https://www.dropbox.com/s/1whc9pkgjn54kaw/SLForge.zip?dl=0)
+[Tool Download](https://drive.google.com/open?id=0ByjpWd4Nz7vtdWhkakhOZ2RkaUE)
+
+## Models demonstrating bugs
+Warning: Opening some models may expose authors' identities: [download](https://drive.google.com/open?id=0ByjpWd4Nz7vtRXU0UnEzV1pDRFE)
 
 ## Simulink configuration (used for model study)
 
