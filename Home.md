@@ -2,6 +2,10 @@
 
 We will use this website for distributing project artifacts for the ICSE reviewers.
 
+## Review Response
+
+ - [Detailed bug reports](http://bit.ly/2z3NyJQ)
+
 ## Collections of Simulink models studied in the paper (blinded)
 
 URLs to the homepages of the Simulink models (individual list of the models) can be downloaded from [here](https://docs.google.com/spreadsheets/d/e/2PACX-1vRfWEG1kCW1A5MsolYUqWUtTy1Gjr958GxYknVMepXfaslr_sNEfe9mSc6yNuw1dbtB6n1TRh4eFHYM/pub?output=xlsx).
